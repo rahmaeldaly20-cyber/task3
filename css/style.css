@@ -1,0 +1,441 @@
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.nav{
+height: 60px;
+height: fit-content;
+width: 100%;
+background-color:  #d9d5ed;
+overflow: hidden;
+}
+.nav1{
+    width: 40%;
+    padding: 15px;
+    float: left;
+    overflow: hidden;
+    text-align: center;
+}
+.logo img{
+    width: 50px;
+    height: 50px;
+    background-color: rgb(90, 23, 190);
+    border-radius: 4px;
+    float: left;
+ margin-left: 45px;
+ margin-right: 10px;
+ margin-top: 10px;
+}
+li{
+    list-style-type: none;
+    display: inline-block;
+ padding: 20px;
+ font-size: large;
+   position: relative;
+}
+.nav2{
+  width: 58%;
+  float: left;
+  text-align: center;
+  
+}
+.nav2 li {
+  position: relative;
+  text-decoration: none;
+  padding: 8px 12px;
+}
+.nav2 li::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px; 
+  background-color: #d924f0;
+  transition:width 0.5s ease;
+  
+}
+
+.nav2 li:hover::after {
+  width: 100%;
+  
+}
+.nav2 li:hover{
+color: #d924f0;
+}
+.logo2 span{
+    font-size: larger;
+   float: left;
+   margin-top: 10px;
+}
+.section{
+    width: 100%;
+    overflow: hidden;
+
+}
+.section1{
+    width: 48%;
+    margin-top: 30px;
+    margin-left: 40px;
+    float: left;
+}
+.section2{
+    width: 42%;
+    float: left;
+    padding: 35px;
+    
+}
+.image1{
+   
+    text-align: center;
+    width: 65%;
+    
+}
+.image1 img{
+    border-radius: 25px;
+    padding: 10px;
+    border: 1px solid #62505065;
+}
+.btns span{
+    border-radius: 17px;
+    background-color: rgb(148, 106, 186);
+    color: white;
+    padding: 5px;
+    margin: 7px;
+   
+}
+h1 span{
+    color: rgb(90, 23, 190);
+}
+.span1{
+font-size: 30px;
+}
+.span2{
+    text-decoration: line-through;
+    padding: 10px;
+}
+.span3{
+color: red;
+border-radius: 17px;
+background-color: rgba(228, 185, 165, 0.852);
+padding: 3px;
+}
+.btn1{
+    width: 70%;
+    height: 50px;
+border-radius: 20px;
+background-color: rgb(185, 30, 209);
+border: none;
+color: aliceblue;
+margin-bottom: 20px;
+position: relative;
+transition: transform 0.5s ease;
+}
+.btn1:hover{
+    transform: scale(1.1);
+}
+.btn1 img{
+    width: 25px;
+}
+.btn2{
+    width: 70%;
+    height: 50px;
+border-radius: 20px;
+background-color:white;
+border: 1px solid black;
+color: black;
+transition: transform 0.5s ease;
+}
+.btn2:hover{
+    transform: scale(1.1);
+}
+
+
+.btn2 img{
+    width: 25px;
+}
+.setup{
+color: rgb(156, 47, 229);
+}
+.section3{
+background-color:  #d9d5ed;
+height: fit-content;
+overflow: hidden;
+height: 750px;
+}
+.header{
+    text-align: center;
+
+}
+.rahma{
+float: left;
+width: 15%;
+margin: 52px;
+background-color:white;
+padding: 20px;
+border-radius: 20px;
+border:1px solid #c1bfcd;
+position: relative;
+
+}
+.rahmasaeed img{
+    width: 100%;
+    border-radius: 20px;
+    position: 20px;
+    transition: transform .7s ease;
+}
+.rahma:hover .rahmasaeed{
+    transform: scale(1.1);
+}
+.category1{
+    background-color: rgb(14, 211, 185);
+    position: absolute;
+    width: 80px;
+    top: 6%;
+    left: 10%;
+    color: white;
+    border-radius: 15px;
+    padding: 3px;
+    height:20px;
+}
+.category2{
+    background-color: rgb(11, 219, 56);
+    position: absolute;
+    width: 65px;
+    top: 6%;
+    left: 10%;
+    color: white;
+    border-radius: 15px;
+    padding: 3px;
+    height: fit-content;
+}
+.category3{
+    background-color: rgb(14, 178, 228);
+    position: absolute;
+    width: 50px;
+    top: 6%;
+    left: 10%;
+    color: white;
+    border-radius: 15px;
+    padding: 4px;
+    height:fit-content;
+}
+.category4{
+    background-color: rgb(228, 131, 11);
+    position: absolute;
+    width: 50px;
+    top: 6%;
+    left: 10%;
+    color: white;
+    border-radius: 15px;
+    padding: 4px;
+    height:20px;
+}
+.btn3{
+color: white;
+background-color:  rgb(185, 30, 209);
+margin-left: 15px;
+border-radius: 20px;
+padding: 10px;
+border: none;
+}
+
+.rahma span{
+margin-right: 50px;
+margin-left: 10px;
+}
+.view button{
+    border:1px solid rgb(185, 30, 209);
+    padding: 15px;
+    background-color: #d9d5ed ;
+    border-radius: 15px;
+    text-align: center;
+    color: rgb(185, 30, 209);
+    
+    transition: tranform .5s ease;
+}
+.view{
+    text-align: center;
+}
+.view button:hover{
+color: aliceblue;
+background-color:rgb(185, 30, 209) ;
+}
+.section4{
+    overflow: hidden;
+    text-align: center;
+    margin-left: 50px;
+    position: relative;
+}
+.prob{
+    float: left;
+    width: 27%;
+    border: 1px solid rgba(0, 0, 0, 0.278);
+    border-radius: 20px;
+    height: 475px;
+    padding: 5px;
+    margin-top: 40px;
+    position: sticky;
+}
+.prob span{
+    font-size: 25px;
+}
+.review{
+    background-color: #e0ddec;
+    height: 10px;
+    border-radius: 5px;
+    width: 70%;
+    margin-left: 10px;
+    margin-top:15px;
+}
+.color1{
+    background-color: #fb8f0a;
+    height: 10px;
+    border-radius: 5px;
+    width: 78%;
+    
+}
+.color2{
+    background-color: #fb8f0a;
+    height: 10px;
+    border-radius: 5px;
+    width: 15%;
+    
+}
+.color3{
+    background-color: #fb8f0a;
+    height: 10px;
+    border-radius: 5px;
+    width: 5%;
+    
+}
+.color4{
+    background-color: #fb8f0a;
+    height: 10px;
+    border-radius: 5px;
+    width: 1.5%;
+    
+}
+.container{
+    overflow: hidden;
+    position: relative;
+    padding: 8px;
+}
+.container span{
+    float: left;
+}
+.container div{
+float: left;
+}
+.pers{
+    position: absolute;
+    top: 4px;
+    right: 10px;
+    
+}.pers3{
+    position: absolute;
+    top: 4px;
+    right: 25px;
+    
+}
+.left{
+     border-bottom: #ceccd6 solid;
+     margin-bottom: 10px;
+}
+.bottom span{
+    font-size: 20px;
+}
+.bottom{
+    overflow: hidden;
+}
+.left2{
+    float: left;
+    margin: 15px;
+}
+.right{
+    float: left;
+    margin: 15px;
+}
+.reviews{
+    float: left;
+width: 55%;
+margin: 20px;
+position: relative;
+}
+.person{
+    border: 1px solid  #ceccd6 ;
+    width: 100%;
+    border-radius: 15px;
+    overflow: hidden;
+    margin: 20px;
+}
+.person span{
+    display: block;
+}
+.perleft img{
+border-radius: 25px;
+float: left;
+margin: 20px;
+}
+.mid{
+    float: left;
+margin: 20px;
+}
+.perright{
+    float: right;
+    margin: 20px;
+}
+.perright div{
+    background-color: rgb(236, 208, 239) ;
+    color:  rgb(139, 7, 159);
+    border-radius: 10px;
+}
+.lorem{
+    float: right;
+    margin: 5px;
+}
+.reviews button{
+    color: white;
+    background-color:rgb(156, 47, 229) ;
+    border-radius: 20px;
+    padding: 15px;
+    border: none;
+    transition: transform .5s ease;
+}
+.reviews button:hover{
+    color: rgb(156, 47, 229);
+    background-color:whitesmoke;
+    border: 1px solid  rgb(156, 47, 229);
+}
+.footer {
+    width: 100%;
+    height: 350px;
+    background-color: rgb(8, 8, 37);
+    color: white;
+    overflow: hidden;
+}
+
+.col1 {
+    width: 40%;
+    padding: 20px;
+    box-sizing: border-box;
+    float: left;
+}
+
+.col2 {
+    width: 20%;
+    padding: 20px;
+    box-sizing: border-box;
+    float: left;
+}
+
+.col2 p {
+    color: rgb(169, 165, 165);
+    transition: .1s;
+}
+
+.col2 p:hover {
+    color: white;
+}
